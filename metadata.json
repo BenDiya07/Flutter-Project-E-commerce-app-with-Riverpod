@@ -1,0 +1,6 @@
+{
+  "name": "ShopVerse — Flutter & Riverpod E-Commerce",
+  "description": "Application e-commerce complète en Flutter & Riverpod avec architecture en couches, gestion d'état réactive (5+ Providers, AsyncValue), panier, favoris persistés, catalogue filtré/trié, profil utilisateur et animations de panier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
